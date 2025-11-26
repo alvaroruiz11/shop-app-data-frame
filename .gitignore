@@ -1,0 +1,36 @@
+venv/
+.env/
+*.env
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Configuración de Jupyter
+.ipynb_checkpoints/
+
+# Archivos de logs
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Salidas de Jupyter
+*.out
+
+# Dependencias instaladas
+/site-packages/
+
+# Archivos generados automáticamente
+*.csv~
+*.bak
+
+# VSCode
+.vscode/
